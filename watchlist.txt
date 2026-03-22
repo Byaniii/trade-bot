@@ -1,0 +1,8 @@
+# PSE Trading Assistant — Sample Watchlist
+# One symbol per line. Lines starting with # are ignored.
+
+JFC
+BDO
+SM
+ALI
+TEL
